@@ -176,3 +176,8 @@ You are not allowed to do this.,غير مسموح لك بهذا الإجراء.
 Zero-rate Reason,سبب نسبة الصفر
 Zero-rate Reason Code,كود سبب نسبة الصفر
 "Last Error","آخر خطأ"
+From Date,من تاريخ
+Invoice,الفاتورة
+Only a failed or pending submission can be sent again. This one is {0}.,يمكن إعادة إرسال الإرسال الفاشل أو المعلّق فقط. هذا الإرسال حالته {0}.
+To Date,إلى تاريخ
+Total,الإجمالي
